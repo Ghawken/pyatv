@@ -18,6 +18,7 @@ from pyatv.support.device_info import (
         ("AppleTV18,1", DeviceModel.AppleTV4KGen4),
         ("AudioAccessory5,1", DeviceModel.HomePodMini),
         ("AudioAccessory11,1", DeviceModel.HomePodMiniGen2),
+        ("HomeAccessory17,1", DeviceModel.HomeView),
         ("bad_model", DeviceModel.Unknown),
     ],
 )
@@ -67,6 +68,7 @@ def test_lookup_existing_version(version, expected_version):
         (DeviceModel.HomePodGen2, OperatingSystem.TvOS),
         (DeviceModel.HomePodMini, OperatingSystem.TvOS),
         (DeviceModel.HomePodMiniGen2, OperatingSystem.TvOS),
+        (DeviceModel.HomeView, OperatingSystem.TvOS),
         (DeviceModel.AppleTVGen1, OperatingSystem.Legacy),
         (DeviceModel.Gen2, OperatingSystem.Legacy),
         (DeviceModel.Gen3, OperatingSystem.Legacy),

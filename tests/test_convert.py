@@ -102,6 +102,7 @@ def test_protocol_str(protocol, output):
         (DeviceModel.HomePodGen2, "HomePod (gen 2)"),
         (DeviceModel.AppleTV4KGen4, "Apple TV 4K (gen 4)"),
         (DeviceModel.HomePodMiniGen2, "HomePod Mini (gen 2)"),
+        (DeviceModel.HomeView, "HomeView"),
         (1234, "Unknown"),
     ],
 )

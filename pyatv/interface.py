@@ -993,6 +993,7 @@ class DeviceInfo:
             DeviceModel.HomePodMini,
             DeviceModel.HomePodGen2,
             DeviceModel.HomePodMiniGen2,
+            DeviceModel.HomeView,
         ]:
             return OperatingSystem.TvOS
         if self.model in [
