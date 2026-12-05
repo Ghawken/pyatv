@@ -198,6 +198,8 @@ class DeviceModel(Enum):
 
     AppleTV4KGen4 = 14
     """Device model is eighth generation Apple TV (Apple TV 4K gen 4)."""
+    HomePodMiniGen2 = 15
+    """Device model is HomePod Mini (second generation)."""
 
 
 class InputAction(Enum):
